@@ -9,13 +9,41 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        
+        ZStack{
+            LinearGradient(colors: [Color("deepGold"),Color("skyBlue")], startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea()
+            
+            
+            VStack {
+                HStack {
+                    Text("testing session layout!")
+                        .font(.system(size: 38,weight: .bold))
+                        .foregroundStyle(.skyBlue)
+                        .padding()
+                    
+                    
+                    
+                }
+                .background(.black)
+                .clipShape(RoundedRectangle(cornerRadius: 24 ))
+                
+                .padding()
+                Spacer()
+                
+                Text("the other View of Text")
+                    .font(.system(size: 35,weight: .bold))
+                    .foregroundStyle(.skyBlue)
+                    .padding()
+                    .background(.deepGold)
+                 
+                
+                Spacer()
+            }
+            
+            
+            
         }
-        .padding()
     }
 }
 
